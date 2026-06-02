@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/benefits/page": "app/benefits/page.js",
+  "/customers/page": "app/customers/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/events/page": "app/events/page.js",
+  "/inventory/page": "app/inventory/page.js",
+  "/login/page": "app/login/page.js",
+  "/models/page": "app/models/page.js",
+  "/page": "app/page.js",
+  "/products/page": "app/products/page.js",
+  "/reports/page": "app/reports/page.js",
+  "/reports/stock-recommendations/page": "app/reports/stock-recommendations/page.js",
+  "/sales/new/page": "app/sales/new/page.js",
+  "/users/page": "app/users/page.js"
+}

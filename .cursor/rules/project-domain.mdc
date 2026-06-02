@@ -1,0 +1,19 @@
+---
+description: Core domain rules for the model agency management MVP
+alwaysApply: true
+---
+
+# Model Agency MVP Domain Rules
+
+- The app exists to support event-time sales entry, item-level sales analysis, inventory tracking, and future stock planning.
+- Keep `sales.favorite_model_id` separate from `sales.seller_user_id`.
+  - `favorite_model_id` means who the customer supports.
+  - `seller_user_id` means who entered or handled the sale.
+- Never store sale totals alone. Always preserve `sales` plus `sale_items`.
+- Customers can support multiple models. Use `customer_favorite_models`, not a single favorite column on `customers`.
+- Product prices must preserve history:
+  - `products.default_price`
+  - `event_products.event_price`
+  - `sale_items.unit_price`
+- Initial MVP excludes compensation, Discord notifications, AI prediction, complex calendars, file uploads, and automatic benefit judgment.
+- Sales entry UX matters more than admin screen polish. Optimize it for fast mobile use during events.

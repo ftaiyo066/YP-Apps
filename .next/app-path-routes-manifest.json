@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/benefits/page": "/benefits",
+  "/customers/page": "/customers",
+  "/dashboard/page": "/dashboard",
+  "/events/page": "/events",
+  "/inventory/page": "/inventory",
+  "/login/page": "/login",
+  "/models/page": "/models",
+  "/page": "/",
+  "/products/page": "/products",
+  "/reports/page": "/reports",
+  "/reports/stock-recommendations/page": "/reports/stock-recommendations",
+  "/sales/new/page": "/sales/new",
+  "/users/page": "/users"
+}

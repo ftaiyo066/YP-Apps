@@ -1,0 +1,22 @@
+---
+description: Supabase PostgreSQL schema and transaction rules
+globs: supabase/**/*.sql,src/server/**/*.ts,src/lib/**/*.ts
+alwaysApply: false
+---
+
+# Database And Transaction Rules
+
+- Use Supabase PostgreSQL migrations for tables, constraints, indexes, views, and transactional RPC functions.
+- Inventory must never be updated without an `inventory_movements` history row.
+- Sales creation must be atomic:
+  1. insert `sales`
+  2. insert `sale_items`
+  3. update `event_inventories`
+  4. insert `inventory_movements`
+  5. insert `customer_benefit_histories` when benefits are selected
+- On inventory shortage:
+  - `staff` and `model` must be blocked.
+  - `admin` and `manager` may force-register only after warning confirmation.
+- Store acting user IDs on important operations such as sales, inventory changes, and benefit grants.
+- Prefer database constraints for invariants: enum-like checks, positive quantities, non-negative money, unique login IDs, and unique event/product/model inventory rows.
+- Add report views for model sales, customer purchases, product quantities, event sales, monthly sales, favorite-model sales, remaining inventory, pending benefits, and simple stock recommendations.
