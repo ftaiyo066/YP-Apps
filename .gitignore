@@ -1,1 +1,88 @@
-node_modules
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+.report/
+
+# Runtime data
+*.cjs
+*.mjs
+
+# Dependency directories
+node_modules/
+.pnp/
+.pnp.cjs
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache/
+
+# Vite
+.vite/
+
+# Docusaurus
+.docusaurus/
+
+# Serverless directories
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# TernJS
+.tern-project
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional RethinkDB per-project database data
+rethinkdb/
+
+# Client-side working directory
+tmp/
+
+# Webpack build products
+build/
+dist/
+.next/
+out/
+.vercel/
+.next/
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# dotenv environment variables file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging.local
+
+# others
+*.env
+
+# Mac
+.DS_Store
+
+# Next.js build output
+.next/
